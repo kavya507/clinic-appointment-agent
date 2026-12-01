@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local clinic database and voice recordings
+clinic.db
+clinic.db-*
+data/*.db
+data/*.db-*
+recordings/
